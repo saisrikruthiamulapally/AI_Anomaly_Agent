@@ -1,0 +1,498 @@
+# AI ANOMALY BUSINESS REPORT
+
+## VERIFIED ANOMALY SUMMARY
+
+- Total anomalies: 212
+- Critical anomalies: 29
+- Warning anomalies: 99
+- Low anomalies: 84
+- Increase anomalies: 150
+- Decrease anomalies: 62
+
+## CRITICAL ANOMALIES
+
+- Date: 2017-01-07 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.25
+  Z-score: 22.12
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-24 00:00:00
+  Metric: orders
+  Value: 1176.0
+  Z-score: 21.12
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-09-06 00:00:00
+  Metric: avg_order_value
+  Value: 814.4
+  Z-score: 17.31
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-24 00:00:00
+  Metric: revenue
+  Value: 179200.03
+  Z-score: 12.73
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-04-27 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -21.63
+  Z-score: -10.46
+  Direction: Decrease
+  Severity: Critical
+- Date: 2017-09-20 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -11.97
+  Z-score: -9.3
+  Direction: Decrease
+  Severity: Critical
+- Date: 2017-04-18 00:00:00
+  Metric: revenue
+  Value: 23433.86
+  Z-score: 8.9
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-08-27 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -3.94
+  Z-score: 8.8
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-08-29 00:00:00
+  Metric: avg_order_value
+  Value: 270.26
+  Z-score: 7.81
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-09-29 00:00:00
+  Metric: avg_order_value
+  Value: 285.1
+  Z-score: 6.97
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-05-23 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -12.52
+  Z-score: -6.66
+  Direction: Decrease
+  Severity: Critical
+- Date: 2018-07-16 00:00:00
+  Metric: orders
+  Value: 245.0
+  Z-score: 6.55
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-04-18 00:00:00
+  Metric: avg_order_value
+  Value: 330.05
+  Z-score: 6.27
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-01-23 00:00:00
+  Metric: revenue
+  Value: 7553.89
+  Z-score: 6.14
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-05-10 00:00:00
+  Metric: avg_order_value
+  Value: 211.01
+  Z-score: 6.08
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-05-13 00:00:00
+  Metric: orders
+  Value: 73.0
+  Z-score: -6.02
+  Direction: Decrease
+  Severity: Critical
+- Date: 2018-04-09 00:00:00
+  Metric: avg_order_value
+  Value: 220.49
+  Z-score: 6.0
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-07-12 00:00:00
+  Metric: avg_order_value
+  Value: 284.1
+  Z-score: 5.95
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-06-07 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -20.43
+  Z-score: 5.74
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-30 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -9.97
+  Z-score: -5.61
+  Direction: Decrease
+  Severity: Critical
+- Date: 2018-06-08 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.04
+  Z-score: 5.6
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-06-11 00:00:00
+  Metric: revenue
+  Value: 57345.56
+  Z-score: 5.55
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-06-21 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -8.74
+  Z-score: 5.51
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-04-01 00:00:00
+  Metric: avg_order_value
+  Value: 302.57
+  Z-score: 5.48
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-01-25 00:00:00
+  Metric: orders
+  Value: 63.0
+  Z-score: 5.39
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-02-07 00:00:00
+  Metric: orders
+  Value: 112.0
+  Z-score: 5.28
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-20 00:00:00
+  Metric: revenue
+  Value: 50621.24
+  Z-score: 5.17
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-02-20 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -15.34
+  Z-score: 5.07
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-12-13 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -13.88
+  Z-score: -5.07
+  Direction: Decrease
+  Severity: Critical
+
+## IMPORTANT WARNING ANOMALIES
+
+- Date: 2017-03-01 00:00:00
+  Metric: orders
+  Value: 99.0
+  Z-score: 4.96
+  Direction: Increase
+  Severity: Warning
+- Date: 2017-12-24 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -17.75
+  Z-score: -4.85
+  Direction: Decrease
+  Severity: Warning
+- Date: 2017-04-19 00:00:00
+  Metric: orders
+  Value: 97.0
+  Z-score: 4.82
+  Direction: Increase
+  Severity: Warning
+- Date: 2017-07-04 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.08
+  Z-score: 4.75
+  Direction: Increase
+  Severity: Warning
+- Date: 2018-05-07 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -9.49
+  Z-score: 4.7
+  Direction: Increase
+  Severity: Warning
+- Date: 2017-10-28 00:00:00
+  Metric: avg_order_value
+  Value: 233.78
+  Z-score: 4.64
+  Direction: Increase
+  Severity: Warning
+- Date: 2017-08-25 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.06
+  Z-score: 4.62
+  Direction: Increase
+  Severity: Warning
+- Date: 2018-02-21 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.23
+  Z-score: 4.6
+  Direction: Increase
+  Severity: Warning
+- Date: 2017-04-27 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.0
+  Z-score: -4.56
+  Direction: Decrease
+  Severity: Warning
+- Date: 2017-08-29 00:00:00
+  Metric: revenue
+  Value: 37025.7
+  Z-score: 4.53
+  Direction: Increase
+  Severity: Warning
+
+## MOST EXTREME ANOMALIES
+
+- Date: 2017-01-07 00:00:00
+  Metric: late_delivery_rate
+  Value: 0.25
+  Z-score: 22.12
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-24 00:00:00
+  Metric: orders
+  Value: 1176.0
+  Z-score: 21.12
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-09-06 00:00:00
+  Metric: avg_order_value
+  Value: 814.4
+  Z-score: 17.31
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-11-24 00:00:00
+  Metric: revenue
+  Value: 179200.03
+  Z-score: 12.73
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-04-27 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -21.63
+  Z-score: -10.46
+  Direction: Decrease
+  Severity: Critical
+- Date: 2017-09-20 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -11.97
+  Z-score: -9.3
+  Direction: Decrease
+  Severity: Critical
+- Date: 2017-04-18 00:00:00
+  Metric: revenue
+  Value: 23433.86
+  Z-score: 8.9
+  Direction: Increase
+  Severity: Critical
+- Date: 2018-08-27 00:00:00
+  Metric: avg_delivery_delay_days
+  Value: -3.94
+  Z-score: 8.8
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-08-29 00:00:00
+  Metric: avg_order_value
+  Value: 270.26
+  Z-score: 7.81
+  Direction: Increase
+  Severity: Critical
+- Date: 2017-09-29 00:00:00
+  Metric: avg_order_value
+  Value: 285.1
+  Z-score: 6.97
+  Direction: Increase
+  Severity: Critical
+
+## SAME-DATE MULTI-METRIC RELATIONSHIPS
+
+- 2016-10-22 00:00:00
+    avg_order_value: Value=61.99, Z-score=-3.3, Direction=Decrease, Severity=Warning
+    orders: Value=1.0, Z-score=-3.87, Direction=Decrease, Severity=Warning
+    revenue: Value=61.99, Z-score=-2.86, Direction=Decrease, Severity=Low
+- 2017-01-07 00:00:00
+    avg_order_value: Value=362.0, Z-score=2.54, Direction=Increase, Severity=Low
+    late_delivery_rate: Value=0.25, Z-score=22.12, Direction=Increase, Severity=Critical
+- 2017-01-23 00:00:00
+    late_delivery_rate: Value=0.06, Z-score=2.78, Direction=Increase, Severity=Low
+    revenue: Value=7553.89, Z-score=6.14, Direction=Increase, Severity=Critical
+- 2017-01-25 00:00:00
+    orders: Value=63.0, Z-score=5.39, Direction=Increase, Severity=Critical
+    revenue: Value=10434.31, Z-score=3.44, Direction=Increase, Severity=Warning
+- 2017-01-26 00:00:00
+    orders: Value=86.0, Z-score=3.8, Direction=Increase, Severity=Warning
+    revenue: Value=15191.96, Z-score=3.66, Direction=Increase, Severity=Warning
+- 2017-02-20 00:00:00
+    avg_delivery_delay_days: Value=-15.34, Z-score=5.07, Direction=Increase, Severity=Critical
+    late_delivery_rate: Value=0.08, Z-score=4.17, Direction=Increase, Severity=Warning
+- 2017-03-01 00:00:00
+    orders: Value=99.0, Z-score=4.96, Direction=Increase, Severity=Warning
+    revenue: Value=18923.17, Z-score=4.48, Direction=Increase, Severity=Warning
+- 2017-04-18 00:00:00
+    avg_order_value: Value=330.05, Z-score=6.27, Direction=Increase, Severity=Critical
+    revenue: Value=23433.86, Z-score=8.9, Direction=Increase, Severity=Critical
+- 2017-04-19 00:00:00
+    avg_delivery_delay_days: Value=-6.78, Z-score=3.77, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.15, Z-score=3.26, Direction=Increase, Severity=Warning
+    orders: Value=97.0, Z-score=4.82, Direction=Increase, Severity=Warning
+- 2017-04-27 00:00:00
+    avg_delivery_delay_days: Value=-21.63, Z-score=-10.46, Direction=Decrease, Severity=Critical
+    late_delivery_rate: Value=0.0, Z-score=-4.56, Direction=Decrease, Severity=Warning
+- 2017-05-13 00:00:00
+    orders: Value=73.0, Z-score=-6.02, Direction=Decrease, Severity=Critical
+    revenue: Value=10675.67, Z-score=-3.28, Direction=Decrease, Severity=Warning
+- 2017-06-12 00:00:00
+    avg_delivery_delay_days: Value=-9.58, Z-score=2.96, Direction=Increase, Severity=Low
+    late_delivery_rate: Value=0.08, Z-score=3.12, Direction=Increase, Severity=Warning
+- 2017-06-21 00:00:00
+    avg_delivery_delay_days: Value=-8.74, Z-score=5.51, Direction=Increase, Severity=Critical
+    orders: Value=35.0, Z-score=-2.62, Direction=Decrease, Severity=Low
+- 2017-07-18 00:00:00
+    avg_order_value: Value=169.02, Z-score=2.94, Direction=Increase, Severity=Low
+    revenue: Value=32450.89, Z-score=2.55, Direction=Increase, Severity=Low
+- 2017-08-29 00:00:00
+    avg_order_value: Value=270.26, Z-score=7.81, Direction=Increase, Severity=Critical
+    revenue: Value=37025.7, Z-score=4.53, Direction=Increase, Severity=Warning
+- 2017-09-08 00:00:00
+    avg_order_value: Value=127.49, Z-score=-2.83, Direction=Decrease, Severity=Low
+    revenue: Value=14789.08, Z-score=-2.58, Direction=Decrease, Severity=Low
+- 2017-09-23 00:00:00
+    orders: Value=88.0, Z-score=-3.03, Direction=Decrease, Severity=Warning
+    revenue: Value=12574.83, Z-score=-2.84, Direction=Decrease, Severity=Low
+- 2017-09-29 00:00:00
+    avg_order_value: Value=285.1, Z-score=6.97, Direction=Increase, Severity=Critical
+    revenue: Value=34497.47, Z-score=2.61, Direction=Increase, Severity=Low
+- 2017-10-06 00:00:00
+    avg_delivery_delay_days: Value=-11.6, Z-score=3.48, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.09, Z-score=3.78, Direction=Increase, Severity=Warning
+- 2017-10-28 00:00:00
+    avg_delivery_delay_days: Value=-12.84, Z-score=-3.14, Direction=Decrease, Severity=Warning
+    avg_order_value: Value=233.78, Z-score=4.64, Direction=Increase, Severity=Warning
+    orders: Value=88.0, Z-score=-3.19, Direction=Decrease, Severity=Warning
+- 2017-10-30 00:00:00
+    avg_delivery_delay_days: Value=-8.21, Z-score=3.92, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.12, Z-score=3.92, Direction=Increase, Severity=Warning
+- 2017-11-06 00:00:00
+    orders: Value=193.0, Z-score=3.03, Direction=Increase, Severity=Warning
+    revenue: Value=33945.14, Z-score=4.41, Direction=Increase, Severity=Warning
+- 2017-11-20 00:00:00
+    avg_order_value: Value=220.09, Z-score=3.36, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.14, Z-score=2.7, Direction=Increase, Severity=Low
+    revenue: Value=50621.24, Z-score=5.17, Direction=Increase, Severity=Critical
+- 2017-11-21 00:00:00
+    avg_delivery_delay_days: Value=-5.47, Z-score=3.02, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.2, Z-score=4.23, Direction=Increase, Severity=Warning
+- 2017-11-24 00:00:00
+    orders: Value=1176.0, Z-score=21.12, Direction=Increase, Severity=Critical
+    revenue: Value=179200.03, Z-score=12.73, Direction=Increase, Severity=Critical
+- 2017-11-30 00:00:00
+    avg_delivery_delay_days: Value=-9.97, Z-score=-5.61, Direction=Decrease, Severity=Critical
+    late_delivery_rate: Value=0.12, Z-score=-3.82, Direction=Decrease, Severity=Warning
+- 2017-12-01 00:00:00
+    avg_delivery_delay_days: Value=-11.15, Z-score=-2.88, Direction=Decrease, Severity=Low
+    avg_order_value: Value=167.57, Z-score=4.08, Direction=Increase, Severity=Warning
+- 2017-12-13 00:00:00
+    avg_delivery_delay_days: Value=-13.88, Z-score=-5.07, Direction=Decrease, Severity=Critical
+    late_delivery_rate: Value=0.05, Z-score=-2.53, Direction=Decrease, Severity=Low
+- 2017-12-24 00:00:00
+    avg_delivery_delay_days: Value=-17.75, Z-score=-4.85, Direction=Decrease, Severity=Warning
+    avg_order_value: Value=117.98, Z-score=-2.74, Direction=Decrease, Severity=Low
+    revenue: Value=6960.79, Z-score=-2.58, Direction=Decrease, Severity=Low
+- 2018-01-24 00:00:00
+    avg_delivery_delay_days: Value=-9.73, Z-score=2.55, Direction=Increase, Severity=Low
+    late_delivery_rate: Value=0.14, Z-score=3.57, Direction=Increase, Severity=Warning
+- 2018-02-14 00:00:00
+    orders: Value=295.0, Z-score=3.01, Direction=Increase, Severity=Warning
+    revenue: Value=43643.36, Z-score=3.02, Direction=Increase, Severity=Warning
+- 2018-02-26 00:00:00
+    avg_order_value: Value=168.68, Z-score=4.07, Direction=Increase, Severity=Warning
+    revenue: Value=50433.96, Z-score=3.18, Direction=Increase, Severity=Warning
+- 2018-03-08 00:00:00
+    avg_delivery_delay_days: Value=-5.34, Z-score=-3.18, Direction=Decrease, Severity=Warning
+    late_delivery_rate: Value=0.25, Z-score=-3.21, Direction=Decrease, Severity=Warning
+- 2018-03-09 00:00:00
+    avg_delivery_delay_days: Value=-6.28, Z-score=-2.7, Direction=Decrease, Severity=Low
+    late_delivery_rate: Value=0.22, Z-score=-3.03, Direction=Decrease, Severity=Warning
+- 2018-03-15 00:00:00
+    orders: Value=290.0, Z-score=4.49, Direction=Increase, Severity=Warning
+    revenue: Value=51935.36, Z-score=3.97, Direction=Increase, Severity=Warning
+- 2018-03-18 00:00:00
+    avg_delivery_delay_days: Value=-7.49, Z-score=-2.91, Direction=Decrease, Severity=Low
+    late_delivery_rate: Value=0.16, Z-score=-2.74, Direction=Decrease, Severity=Low
+- 2018-04-01 00:00:00
+    avg_delivery_delay_days: Value=-8.54, Z-score=-2.71, Direction=Decrease, Severity=Low
+    late_delivery_rate: Value=0.1, Z-score=-3.09, Direction=Decrease, Severity=Warning
+- 2018-04-04 00:00:00
+    avg_delivery_delay_days: Value=-10.87, Z-score=-4.35, Direction=Decrease, Severity=Warning
+    late_delivery_rate: Value=0.07, Z-score=-2.57, Direction=Decrease, Severity=Low
+- 2018-04-21 00:00:00
+    avg_delivery_delay_days: Value=-15.37, Z-score=-4.0, Direction=Decrease, Severity=Warning
+    avg_order_value: Value=144.01, Z-score=-3.41, Direction=Decrease, Severity=Warning
+- 2018-05-07 00:00:00
+    avg_delivery_delay_days: Value=-9.49, Z-score=4.7, Direction=Increase, Severity=Warning
+    orders: Value=372.0, Z-score=2.95, Direction=Increase, Severity=Low
+    revenue: Value=62568.25, Z-score=3.31, Direction=Increase, Severity=Warning
+- 2018-05-23 00:00:00
+    avg_delivery_delay_days: Value=-12.52, Z-score=-6.66, Direction=Decrease, Severity=Critical
+    late_delivery_rate: Value=0.02, Z-score=-3.49, Direction=Decrease, Severity=Warning
+- 2018-06-07 00:00:00
+    avg_delivery_delay_days: Value=-20.43, Z-score=5.74, Direction=Increase, Severity=Critical
+    revenue: Value=42676.38, Z-score=2.8, Direction=Increase, Severity=Low
+- 2018-06-08 00:00:00
+    avg_delivery_delay_days: Value=-15.29, Z-score=4.23, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.04, Z-score=5.6, Direction=Increase, Severity=Critical
+- 2018-06-11 00:00:00
+    orders: Value=294.0, Z-score=4.33, Direction=Increase, Severity=Warning
+    revenue: Value=57345.56, Z-score=5.55, Direction=Increase, Severity=Critical
+- 2018-07-03 00:00:00
+    avg_delivery_delay_days: Value=-14.55, Z-score=2.96, Direction=Increase, Severity=Low
+    late_delivery_rate: Value=0.02, Z-score=3.13, Direction=Increase, Severity=Warning
+- 2018-07-09 00:00:00
+    avg_delivery_delay_days: Value=-9.22, Z-score=2.64, Direction=Increase, Severity=Low
+    late_delivery_rate: Value=0.05, Z-score=3.84, Direction=Increase, Severity=Warning
+- 2018-07-12 00:00:00
+    avg_order_value: Value=284.1, Z-score=5.95, Direction=Increase, Severity=Critical
+    late_delivery_rate: Value=0.11, Z-score=2.55, Direction=Increase, Severity=Low
+- 2018-07-18 00:00:00
+    orders: Value=307.0, Z-score=2.96, Direction=Increase, Severity=Low
+    revenue: Value=51392.43, Z-score=3.4, Direction=Increase, Severity=Warning
+- 2018-07-30 00:00:00
+    avg_delivery_delay_days: Value=-7.04, Z-score=4.18, Direction=Increase, Severity=Warning
+    late_delivery_rate: Value=0.12, Z-score=4.26, Direction=Increase, Severity=Warning
+- 2018-08-06 00:00:00
+    orders: Value=372.0, Z-score=2.91, Direction=Increase, Severity=Low
+    revenue: Value=65860.43, Z-score=4.13, Direction=Increase, Severity=Warning
+- 2018-08-24 00:00:00
+    orders: Value=99.0, Z-score=-2.73, Direction=Decrease, Severity=Low
+    revenue: Value=11450.76, Z-score=-2.52, Direction=Decrease, Severity=Low
+
+## AI BUSINESS INTERPRETATION
+
+## POSSIBLE BUSINESS IMPLICATIONS
+
+The following business implications have been identified:
+
+* Unusually high late delivery rates on specific dates may indicate issues with delivery timelines or processes.
+* High orders volumes on certain dates could be indicative of increased demand or operational capacity issues.
+* Elevated average order values on specific dates may suggest changes in customer behavior or market trends.
+* Significant revenue spikes on certain dates could be related to increased sales or marketing efforts.
+* Low average delivery delay days on specific dates may indicate improvements in delivery efficiency or reduced lead times.
+* High average delivery delay days on specific dates may suggest operational issues or delays in the supply chain.
+
+## RECOMMENDED INVESTIGATION ACTIONS
+
+The following investigation actions are recommended:
+
+1. Investigate the underlying records for the most extreme anomalies to identify potential causes.
+2. Compare critical anomalies with the metric's recent baseline and surrounding observations to understand trends and patterns.
+3. Review dates where multiple metrics were anomalous simultaneously to identify potential correlations or relationships.
+4. Review metrics that repeatedly generate warning or critical anomalies to identify potential operational issues or areas for improvement.
+5. Validate unusual observations against the underlying order and delivery records to ensure accuracy and consistency.
